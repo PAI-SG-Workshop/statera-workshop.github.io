@@ -28,20 +28,23 @@ Official knowledge portal
 <!-- STATERA-PORTAL-DIRECTORY-END -->
 
 <!-- WG03-REGISTRY-DIRECTORY:BEGIN -->
-## WG03 Physical AI Model Taxonomy & Registry v0.8
+## WG03 Physical AI Model Taxonomy & Registry v2.1
 
 **Portal:** https://statera-workshop.github.io/  
 **Repository source:** https://github.com/Statera-Workshop  
-**Inventory snapshot:** 2026-12-14 09:43:10 (KST)  
-**Public GitHub repository records observed:** 273 technical; 275 including organization overview and portal repository.  
-**Status:** v0.8 is a review draft, not an approved schema or a claim of tested models.
+**Inventory snapshot:** 2026-12-25 (KST), organization repository list  
+**Public GitHub repository records observed:** 583 technical; 585 including organization overview and portal repository.  
+**Status:** v2.1 is a review document, not an approved schema or a claim of tested models.
 
-The public portal presents the 10 function codes (`M01`–`M10`), seven learning paradigms, two reserved values, the staged Registry A/B/C, and a searchable inventory of source GitHub repositories. A published GitHub repository does **not** establish model training, validated checkpoints, GitHub Release publication, functional verification, or robot integration.
+By origin: Phase 1 115, Phase 2 64, Phase 3 127 (in progress), RL working group 13, earlier waves 264.
+
+The public portal presents the 10 function codes (`M01`–`M10`), seven learning paradigms, two reserved values, the staged Registry A/B/C, the phase roadmap, and a searchable inventory of source GitHub repositories. A published GitHub repository does **not** establish model training, validated checkpoints, GitHub Release publication, functional verification, or robot integration.
 
 - [STATERA Workshop Portal](https://statera-workshop.github.io/)
 - [PAI-SG Workshop Portal](https://pai-sg-workshop.github.io/)
 - [Statera-Workshop GitHub source](https://github.com/Statera-Workshop)
-Reference: Physical AI Model Taxonomy & Registry v0.8 (review draft); the complete reference document is bundled with the local update kit and is not presumed to exist in this GitHub repository.
+
+Reference: Physical AI Model Taxonomy & Registry v2.1 (review document); the complete reference document is not presumed to exist in this GitHub repository.
 
 This addition does not replace the existing portal navigation or professional contact links.
 
